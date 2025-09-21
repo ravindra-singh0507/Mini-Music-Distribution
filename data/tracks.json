@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "title": "Sunrise",
+    "artist": "Asha Gupta",
+    "releaseDate": "2024-01-10",
+    "genre": "Pop",
+    "status": "Released",
+    "description": "A bright pop single."
+  },
+  {
+    "id": "2",
+    "title": "Midnight Drive",
+    "artist": "Rohit Verma",
+    "releaseDate": "2024-05-22",
+    "genre": "Electronic",
+    "status": "Draft",
+    "description": "Chill electronic track."
+  },
+  {
+    "id": "3",
+    "title": "Folk Tales",
+    "artist": "Sana Rao",
+    "releaseDate": "2023-11-03",
+    "genre": "Folk",
+    "status": "Released",
+    "description": "Acoustic folk storytelling."
+  },
+  {
+    "id": "4",
+    "title": "ice cream",
+    "artist": "selena",
+    "releaseDate": "2025-01-01",
+    "genre": "",
+    "status": "Draft",
+    "description": ""
+  },
+  {
+    "id": "5",
+    "title": "Calm Down",
+    "artist": "Selena Gomez",
+    "releaseDate": "2022-01-01",
+    "genre": "Afrobeats",
+    "status": "Draft",
+    "description": ""
+  },
+  {
+    "id": "6",
+    "title": "Cruel Summer",
+    "artist": "Taylor Swift",
+    "releaseDate": "2019-01-02",
+    "genre": "",
+    "status": "Draft",
+    "description": ""
+  }
+]
